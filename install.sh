@@ -145,7 +145,7 @@ main() {
                 rm -f "${tmp_archive}"
     
                 # Check to see if file was delivered
-                if ! tailscale ping -c 1 "${chosen_device}" &>/dev/null; ; then
+                if ! tailscale ping -c 1 "${chosen_device}" &>/dev/null ; then
                     kdialog --title 'Taildrop' --passivepopup "'${file}' folder not delivered" --icon "${HOME}/Themes/Icons/tailscale.png"
                     exit 1
                 fi
@@ -160,7 +160,7 @@ main() {
             list_names+="${file##*/}, "
     
                 # Check to see if file was delivered
-                if ! tailscale ping -c 1 "${chosen_device}" &>/dev/null; ; then
+                if ! tailscale ping -c 1 "${chosen_device}" &>/dev/null ; then
                     kdialog --title 'Taildrop' --passivepopup "'${file}' not delivered" --icon "${HOME}/Themes/Icons/tailscale.png"
                     exit 1
                 fi
@@ -221,7 +221,7 @@ EOF
 # Main function
 main() {
   local taildrop_script="${HOME}/.config/dolphin_service_menus_creator/taildrop_script.sh"
-  local desktop_file_path="${HOME}/.local/share/kservices5/ServiceMenus/Taildrop.desktop"
+  local desktop_file_path="${HOME}/.local/share/kio/servicemenus/Taildrop.desktop"
 
   download_icon
   generate_taildrop_script "${taildrop_script}"
